@@ -6,17 +6,18 @@ capped at 1% of the curve's real SOL reserve).
 
 ## Strategy
 
-- **Buy proven demand, not launches**: a coin must already be rising
-  (recent and since-birth returns), with buy-dominated rolling flow,
-  several distinct buyers, and a real reserve large enough that the
-  order-size cap allows a meaningful stake — but not so extended that it
-  is already parabolic or dumping off its peak.
-- **Size** at the cap up to 0.35 SOL, scaled down after equity drawdowns
-  instead of martingaling.
-- **Exit mechanically**: take-profit, bank half on a strong pop then trail
-  the rest, −13% hard stop, stale-flow exit, and a time stop. Round-trip
-  fees are ~2.5% plus tx fees, so entries demand a move already clear of
-  cost.
+- **Buy proven demand, not launches**: real reserve 3–9 SOL, at least 8
+  distinct buyers, buy-dominated rolling flow, price not yet vertical and
+  not dumping off its peak. One entry per mint, ever.
+- **Size** small — at the order cap up to 0.04 SOL, scaled down after
+  equity drawdowns instead of martingaling — so a losing streak costs
+  little and one runner can pay for many losers.
+- **Tight buy slippage** (400 bps): fills land 2 slots after the decision,
+  so if the price ran away in between the order is rejected for free
+  rather than filled at the top.
+- **Exit mechanically**: +35% take-profit, trailing stop after +15%,
+  −18% hard stop, stale-flow exit, and a time stop. Round-trip fees are
+  ~2.5% plus tx fees.
 - **Pacing**: entry thresholds loosen if the distinct-mint count falls
   behind the elapsed share of the 6h window, so the 20-coin guardrail is
   met without forcing bad trades early.
